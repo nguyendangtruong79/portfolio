@@ -27,7 +27,7 @@ const script: Step[] = [
     out: [
       <span key="1"><span className={ok}>✓</span> Compiled successfully <span className={dim}>in 6.1s</span></span>,
       <span key="2"><span className={dim}>Route /app/returns ·</span> First Load JS <span className={ok}>142 kB</span> <span className={dim}>(was 258 kB)</span></span>,
-      <span key="3"><span className={ok}>↓ 45%</span> initial bundle via next/dynamic viewers</span>,
+      <span key="3"><span className={ok}>↓</span> initial bundle via next/dynamic viewers</span>,
     ],
   },
   {

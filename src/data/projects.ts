@@ -71,11 +71,9 @@ export const caseStudies: CaseStudy[] = [
     ],
     metrics: [
       {
-        value: 45,
-        prefix: "-",
-        suffix: "%",
-        label: "Initial bundle",
-        detail: "Dynamic code-splitting (next/dynamic) for complex document viewer modules.",
+        value: 8,
+        label: "Core modules",
+        detail: "Production-critical modules delivered, with code-splitting (next/dynamic) for document viewers.",
       },
       {
         value: 60,

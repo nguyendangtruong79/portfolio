@@ -53,7 +53,7 @@ export const leadership: ImpactItem[] = [
 ];
 
 export const headlineMetrics: Metric[] = [
-  { value: 45, prefix: "-", suffix: "%", label: "Initial bundle size", detail: "Tax SaaS Platform" },
+  { value: 50, prefix: "-", suffix: "%", label: "Build & deploy time", detail: "Micro-frontends · Retail" },
   { value: 55, prefix: "-", suffix: "%", label: "Page load time", detail: "4.0s → 1.8s · ICT" },
   { value: 10000, suffix: "+", label: "Records @ 60 FPS", detail: "Virtualized trees" },
   { value: 200, suffix: "+", label: "Tenant-scoped hooks", detail: "TanStack Query" },

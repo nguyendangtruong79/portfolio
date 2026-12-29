@@ -411,12 +411,12 @@ export function useTaxReturnDetail(ctx: TenantContext, returnId: string) {
         id: "bundle-splitting-rules",
         categoryId: "performance-virtualization",
         filename: "01-code-splitting-tactics.ts",
-        title: "Quy tắc thiết lập Dynamic Code Splitting để giảm 45% Initial Bundle trong ứng dụng lớn?",
+        title: "Quy tắc thiết lập Dynamic Code Splitting để giảm Initial Bundle trong ứng dụng lớn?",
         difficulty: "Easy",
         estimatedTime: "5 mins",
         tags: ["Webpack", "Vite", "Bundle Size"],
         situation:
-          "Ứng dụng quản trị tài chính tại nền tảng Tax SaaS ban đầu tải file main JS lên tới 1.8MB, dẫn đến thời gian tải trang ở mạng 4G/di động mất hơn 4 giây.",
+          "Ứng dụng quản trị tài chính tại nền tảng Tax SaaS ban đầu tải file main JS quá lớn, dẫn đến thời gian tải trang ở mạng 4G/di động mất hơn 4 giây.",
         task:
           "Phân tích bundle và chia nhỏ gói mã nguồn (code-splitting) sao cho initial chunk chỉ tải đúng những gì cần thiết cho First Contentful Paint.",
         actions: [
@@ -425,7 +425,7 @@ export function useTaxReturnDetail(ctx: TenantContext, returnId: string) {
           "Cấu hình Vite manualChunks tách riêng vendor libraries ít thay đổi (`react`, `react-dom`, `tanstack`) vào cache dài hạn của trình duyệt.",
         ],
         result: {
-          metrics: ["Initial JS từ 1.8MB -> 720kB (-45%)", "First Load JS < 150kB", "LCP cải thiện từ 4.0s -> 1.8s"],
+          metrics: ["Giảm dung lượng Initial JS nhờ code-splitting", "LCP cải thiện từ 4.0s -> 1.8s"],
           summary: "Tối ưu dung lượng tải ban đầu, tăng điểm Core Web Vitals trên mọi thiết bị.",
         },
         artifact: {
