@@ -26,7 +26,7 @@ export const skills = {
   languages: ["TypeScript", "JavaScript", "HTML5", "CSS3", "SQL", "C# (reading)", "Dart (basics)"],
   frontend: ["React 19 / 18", "Next.js 14–16 App Router", "Vue 3 Composition API", "TanStack Query", "Zustand", "Apollo GraphQL", "Tailwind CSS", "Shadcn UI", "Framer Motion", "Pinia"],
   mobile: ["React Native (iOS & Android)", "Bridge & TurboModules", "Goong Maps API", "Offline-first resilience"],
-  backend: ["Node.js BFF", ".NET/C# collaboration", "Redis (TTL 60s–900s)", "WebSockets (Pusher)", "Stripe Payments"],
+  backend: ["Node.js BFF", "NestJS", "PostgreSQL", "Prisma ORM", "ETL jobs", ".NET/C# collaboration", "Redis (TTL 60s–900s)", "WebSockets (Pusher)", "Stripe Payments"],
   architecture: ["Micro-frontends (Module Federation, NX)", "Multi-tenant SaaS Isolation", "Virtualization (@tanstack/react-virtual)", "Zero-CLS Streaming"],
   testing_quality: ["Vitest", "Playwright (E2E)", "React Testing Library", "Azure DevOps CI/CD", "Husky / Commitlint"],
   leadership: ["Front-End Team Lead (Squad of 5)", "Engineering standards & RFCs", "Mentoring 3+ devs", "Delivery ownership"],
