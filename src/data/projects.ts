@@ -140,7 +140,7 @@ export const caseStudies: CaseStudy[] = [
     ],
     metrics: [
       {
-        value: 60,
+        value: 55,
         prefix: "-",
         suffix: "%",
         label: "Page load",
