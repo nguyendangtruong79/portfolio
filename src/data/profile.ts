@@ -8,8 +8,8 @@
 export const profile = {
   name: "Nguyen Dang Truong",
   handle: "ndtruong",
-  title: "Senior Frontend Engineer · Tech Lead",
-  subTitle: "Frontend-focused with Mobile (React Native) & Backend Familiarity",
+  title: "Senior Fullstack Engineer · Front-End Tech Lead",
+  subTitle: "Next.js & Node.js / NestJS, with Mobile (React Native)",
   location: "Hanoi, Vietnam · Remote-friendly (UTC+7)",
   availability: "Available for Senior, Tech Lead & Staff Roles",
   phone: "(+84) 967 673 814",

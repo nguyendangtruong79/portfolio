@@ -27,11 +27,11 @@ const ibmPlexMono = IBM_Plex_Mono({
 
 export const metadata: Metadata = {
   title: `${profile.name} — ${profile.title}`,
-  description: `${profile.title}. Engineering resilient, high-concurrency frontend architectures, multi-tenant state isolation, and high-velocity engineering cultures.`,
+  description: `${profile.title}. Engineering resilient, high-concurrency fullstack architectures, multi-tenant state isolation, and high-velocity engineering cultures.`,
   keywords: [
     "Senior Software Engineer",
     "Frontend Lead",
-    "Staff Frontend Engineer",
+    "Senior Fullstack Engineer",
     "Next.js App Router",
     "TypeScript",
     "Architecture",

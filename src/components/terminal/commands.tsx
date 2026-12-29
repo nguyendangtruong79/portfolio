@@ -132,7 +132,7 @@ export function runCommand(raw: string, ctx: CommandContext): CommandResult {
           <span key="1" className={C.hl}>{profile.name} — {profile.title}</span>,
           <span key="2" className={C.dim}>{profile.location} · {profile.yearsOfExperience} yrs exp</span>,
           <span key="3">
-            High-impact Senior Frontend Engineer &amp; Tech Lead architecting scalable,
+            High-impact Senior Fullstack Engineer &amp; Front-End Tech Lead architecting scalable,
             high-concurrency enterprise web applications, multi-tenant SaaS runtimes,
             and cross-platform mobile apps. Certified Claude Architect (2025).
           </span>,

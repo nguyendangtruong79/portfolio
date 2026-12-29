@@ -1,4 +1,4 @@
-# Nguyen Dang Truong — Senior Frontend Engineer & Tech Lead Portfolio
+# Nguyen Dang Truong — Senior Fullstack Engineer & Front-End Tech Lead Portfolio
 
 > High-performance developer-centric portfolio engineered with **Next.js 16 (App Router)**, **React 19**, **Tailwind CSS v4**, and **Framer Motion**.
 
@@ -69,7 +69,7 @@ npm run start
 
 ## 📬 Contact & Connect
 
-- **Engineer**: Nguyen Dang Truong (Senior Frontend Engineer · Tech Lead)
+- **Engineer**: Nguyen Dang Truong (Senior Fullstack Engineer · Front-End Tech Lead)
 - **Email**: [truong.nd2706@gmail.com](mailto:truong.nd2706@gmail.com)
 - **Phone**: (+84) 967 673 814
 - **LinkedIn**: [https://www.linkedin.com/in/đăng-trường-nguyễn-36b297422/](https://www.linkedin.com/in/%C4%91%C4%83ng-tr%C6%B0%E1%BB%9Dng-nguy%E1%BB%85n-36b297422/)
