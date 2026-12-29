@@ -118,7 +118,7 @@ export const caseStudies: CaseStudy[] = [
       "Large-scale enterprise access-control and identity platform, integrated directly with peripheral hardware (camera capture, recognition streams) and a .NET backend.",
     accent: "cyan",
     hash: "7be04d9",
-    period: "2022 — 2024",
+    period: "2025 — 2026",
     challenges: [
       "Initial page load hit 4.0s from heavy third-party libraries and an unoptimized architecture.",
       "UI jitter and cascading re-renders from high-frequency hardware telemetry colliding with remote identity sync.",
