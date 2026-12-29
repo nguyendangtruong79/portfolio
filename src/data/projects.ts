@@ -49,7 +49,7 @@ export const caseStudies: CaseStudy[] = [
       "B2B2C SaaS platform serving US audit/CPA firms and SMBs, handling highly sensitive multi-tenant financial data across thousands of client entities.",
     accent: "emerald",
     hash: "a3f9c21",
-    period: "2024 — Present",
+    period: "2026 — Present",
     challenges: [
       "Render 10,000+ hierarchical financial tree records concurrently without dropping browser frames.",
       "Eliminate cross-tenant data leakage while thousands of tax computations and document exports run in parallel.",
