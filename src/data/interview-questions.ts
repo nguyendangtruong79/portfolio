@@ -304,7 +304,7 @@ export function SearchInputBar() {
         estimatedTime: "10 mins",
         tags: ["TanStack Query", "Security", "Multi-Tenant", "Fintech"],
         situation:
-          "Tại DynaTax AI, kiểm toán viên thường xuyên chuyển đổi giữa hàng chục công ty khách hàng (Tenant) khác nhau. Nếu dùng cache key toàn cục (ví dụ: `['ledger']`), dữ liệu tài chính nhạy cảm của Tenant A có thể bị hiển thị sang Tenant B trước khi kịp refetch.",
+          "Tại nền tảng Tax SaaS, kiểm toán viên thường xuyên chuyển đổi giữa hàng chục công ty khách hàng (Tenant) khác nhau. Nếu dùng cache key toàn cục (ví dụ: `['ledger']`), dữ liệu tài chính nhạy cảm của Tenant A có thể bị hiển thị sang Tenant B trước khi kịp refetch.",
         task:
           "Xây dựng cơ chế cô lập cache cứng ở tầng client sao cho rò rỉ dữ liệu chéo là điều bất khả thi ở cấp độ compile-time.",
         actions: [
@@ -416,7 +416,7 @@ export function useTaxReturnDetail(ctx: TenantContext, returnId: string) {
         estimatedTime: "5 mins",
         tags: ["Webpack", "Vite", "Bundle Size"],
         situation:
-          "Ứng dụng quản trị tài chính tại DynaTax AI ban đầu tải file main JS lên tới 1.8MB, dẫn đến thời gian tải trang ở mạng 4G/di động mất hơn 4 giây.",
+          "Ứng dụng quản trị tài chính tại nền tảng Tax SaaS ban đầu tải file main JS lên tới 1.8MB, dẫn đến thời gian tải trang ở mạng 4G/di động mất hơn 4 giây.",
         task:
           "Phân tích bundle và chia nhỏ gói mã nguồn (code-splitting) sao cho initial chunk chỉ tải đúng những gì cần thiết cho First Contentful Paint.",
         actions: [
@@ -463,7 +463,7 @@ export function TaxReportSection({ shouldOpen }: { shouldOpen: boolean }) {
         estimatedTime: "9 mins",
         tags: ["Virtualization", "TanStack Virtual", "60 FPS"],
         situation:
-          "Báo cáo tài chính chi tiết tại DynaTax AI chứa cấu trúc cây cha-con nhiều tầng lồng nhau với hơn 10.000 dòng. Nếu render toàn bộ DOM cùng lúc, trình duyệt bị đóng băng (Frame drop xuống 4 FPS) mất hơn 3 giây để scroll.",
+          "Báo cáo tài chính chi tiết tại nền tảng Tax SaaS chứa cấu trúc cây cha-con nhiều tầng lồng nhau với hơn 10.000 dòng. Nếu render toàn bộ DOM cùng lúc, trình duyệt bị đóng băng (Frame drop xuống 4 FPS) mất hơn 3 giây để scroll.",
         task:
           "Triển khai kỹ thuật DOM Virtualization (Windowing) cho dữ liệu cây phân cấp với độ cao dòng động mà vẫn giữ nguyên trải nghiệm cuộn mượt mà.",
         actions: [
@@ -891,7 +891,7 @@ export function AnimatedVehicleMarker({ nextCoords }: { nextCoords: { latitude: 
         estimatedTime: "5 mins",
         tags: ["Node.js", "Redis", "BFF", "Caching"],
         situation:
-          "Hàng nghìn người dùng truy cập kiểm tra báo cáo thuế tại DynaTax AI vào kỳ quyết toán thuế, khiến cơ sở dữ liệu chính bị quá tải hàng nghìn truy vấn trùng lặp.",
+          "Hàng nghìn người dùng truy cập kiểm tra báo cáo thuế tại nền tảng Tax SaaS vào kỳ quyết toán thuế, khiến cơ sở dữ liệu chính bị quá tải hàng nghìn truy vấn trùng lặp.",
         task:
           "Xây dựng tầng đệm Redis Caching trên Node.js BFF với cơ chế TTL thích ứng tùy theo mức độ biến động của dữ liệu.",
         actions: [
@@ -944,7 +944,7 @@ export function AnimatedVehicleMarker({ nextCoords }: { nextCoords: { latitude: 
         estimatedTime: "8 mins",
         tags: ["WebSockets", "Pusher", "Event-Driven", "Real-Time"],
         situation:
-          "Trước đây DynaTax AI sử dụng HTTP Polling cứ 5 giây gửi 1 request để kiểm tra tiến độ xuất file PDF và trạng thái nộp thuế. Điều này tạo ra hàng triệu request rác mỗi ngày làm chậm server.",
+          "Trước đây nền tảng Tax SaaS sử dụng HTTP Polling cứ 5 giây gửi 1 request để kiểm tra tiến độ xuất file PDF và trạng thái nộp thuế. Điều này tạo ra hàng triệu request rác mỗi ngày làm chậm server.",
         task:
           "Thay thế polling bằng kiến trúc hướng sự kiện thời gian thực (Event-Driven) dùng Pusher WebSockets và Redis Pub/Sub.",
         actions: [

@@ -57,7 +57,7 @@ export function CliPlayground() {
             "/interview",
             "cat skills.json",
             "git log --oneline",
-            "open dynatax",
+            "open tax-saas",
             "contact --direct",
             "sudo hire-me",
           ]}

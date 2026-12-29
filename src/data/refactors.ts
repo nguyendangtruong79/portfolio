@@ -13,7 +13,7 @@ export const refactors: RefactorSample[] = [
     id: "tenant-keys",
     title: "Tenant-scoped query keys",
     file: "hooks/useClientLedger.ts",
-    project: "DynaTax AI",
+    project: "Tax SaaS Platform",
     summary:
       "Global cache keys let one firm's ledger hydrate another's view after an org switch. A typed key factory makes the tenant part of every key — leakage becomes a compile error.",
     before: `// ❌ Global key — cache survives org switches
@@ -84,7 +84,7 @@ export function MatchBadge() {
     id: "realtime",
     title: "Polling → event stream",
     file: "realtime/useFilingStatus.ts",
-    project: "DynaTax AI",
+    project: "Tax SaaS Platform",
     summary:
       "5-second polling hammered the BFF and still felt stale. A Pusher subscription writes straight into the TanStack cache: zero polling traffic, sub-second status updates.",
     before: `// ❌ N clients × 12 req/min, still up to 5s stale

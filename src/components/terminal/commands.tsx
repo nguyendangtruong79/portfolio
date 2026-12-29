@@ -34,8 +34,8 @@ export const skills = {
 };
 
 const gitLog: [string, string][] = [
-  ["a3f9c21", "feat(dynatax): tenant-scoped query key factory for 200+ hooks"],
-  ["e81b0d4", "perf(dynatax): virtualize financial tree — 10k rows @ 60fps"],
+  ["a3f9c21", "feat(tax-saas): tenant-scoped query key factory for 200+ hooks"],
+  ["e81b0d4", "perf(tax-saas): virtualize financial tree — 10k rows @ 60fps"],
   ["4d2c7f9", "feat(bff): redis cache layer w/ adaptive TTL 60s–900s"],
   ["b90e113", "refactor(realtime): replace polling with pusher event stream"],
   ["7be04d9", "perf(ict): route-level splitting — LCP 4.0s → 1.8s"],
@@ -76,7 +76,7 @@ const helpRows: [string, string][] = [
   ["cat skills.json", "structured skill inventory"],
   ["git log --oneline", "highlights, as commits"],
   ["ls projects", "list case studies"],
-  ["open <project>", "open a case study, e.g. open dynatax"],
+  ["open <project>", "open a case study, e.g. open tax-saas"],
   ["contact --direct", "copy email + show links"],
   ["goto <section>", `scroll to: ${sections.join(" | ")}`],
   ["resume", "download resume (DOCX)"],

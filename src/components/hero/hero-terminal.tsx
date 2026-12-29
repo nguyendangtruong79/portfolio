@@ -18,7 +18,7 @@ const script: Step[] = [
     cmd: "git log -1 --format='%h %s'",
     out: [
       <span key="1">
-        <span className={warn}>a3f9c21</span> feat(dynatax): tenant-scoped query keys × 200 hooks
+        <span className={warn}>a3f9c21</span> feat(tax-saas): tenant-scoped query keys × 200 hooks
       </span>,
     ],
   },

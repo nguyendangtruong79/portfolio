@@ -38,9 +38,9 @@ export interface CaseStudy {
 
 export const caseStudies: CaseStudy[] = [
   {
-    id: "dynatax",
+    id: "tax-saas",
     index: "01",
-    name: "DynaTax AI",
+    name: "Tax SaaS Platform",
     org: "Fintech · US Tax SaaS",
     tagline:
       "Multi-tenant enterprise SaaS runtime for automated US tax filing, high-concurrency document rendering & asynchronous financial stream processing.",

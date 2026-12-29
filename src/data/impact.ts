@@ -53,7 +53,7 @@ export const leadership: ImpactItem[] = [
 ];
 
 export const headlineMetrics: Metric[] = [
-  { value: 45, prefix: "-", suffix: "%", label: "Initial bundle size", detail: "DynaTax AI" },
+  { value: 45, prefix: "-", suffix: "%", label: "Initial bundle size", detail: "Tax SaaS Platform" },
   { value: 60, prefix: "-", suffix: "%", label: "Page load time", detail: "4.0s → 1.8s · ICT" },
   { value: 10000, suffix: "+", label: "Records @ 60 FPS", detail: "Virtualized trees" },
   { value: 200, suffix: "+", label: "Tenant-scoped hooks", detail: "TanStack Query" },
